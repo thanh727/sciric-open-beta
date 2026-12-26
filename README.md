@@ -5,6 +5,8 @@ collection supports reproducible scientific software and communication.
 The tools help researchers manage evidence, test local workflows, review
 technical outputs, and create academic presentations using Codex.
 
+[Read the Open Beta announcement](ANNOUNCEMENT.md).
+
 ## Published packages
 
 | Package | Release | Purpose |
@@ -14,8 +16,8 @@ technical outputs, and create academic presentations using Codex.
 | [Academic Presentation Studio](https://github.com/thanh727/academic-presentation-studio-open-beta) | [0.4.2](https://github.com/thanh727/academic-presentation-studio-open-beta/releases/tag/v0.4.2) | Academic storytelling, figures, presentation design and editable PowerPoint output. |
 | [Bioinformatics Software Studio](https://github.com/thanh727/bioinformatics-software-studio-open-beta) | [0.6.2](https://github.com/thanh727/bioinformatics-software-studio-open-beta/releases/tag/v0.6.2) | Scientific software development, validation and lifecycle workflows. |
 | [Editorial Board](https://github.com/thanh727/editorial-board) | [0.1.0](https://github.com/thanh727/editorial-board/releases/tag/v0.1.0) | Single-editor and multi-role editorial review. |
-| [SciRIC Unified Core](https://github.com/thanh727/sciric-core) | [0.1.8](https://github.com/thanh727/sciric-core/releases/tag/v0.1.8) | Local registry, installer and native Codex handoff for 26 capabilities. |
-| [SciRIC Control Panel](https://github.com/thanh727/sciric-control-panel) | [0.1.2 source](https://github.com/thanh727/sciric-control-panel/releases/tag/v0.1.2) | SwiftUI configuration and diagnostics for Unified Core. |
+| [SciRIC Unified Core](https://github.com/thanh727/sciric-core) | [0.1.9](https://github.com/thanh727/sciric-core/releases/tag/v0.1.9) | Local registry, installer and native Codex handoff for 26 capabilities. |
+| [SciRIC Control Panel](https://github.com/thanh727/sciric-control-panel) | [0.1.3 source](https://github.com/thanh727/sciric-control-panel/releases/tag/v0.1.3) | SwiftUI configuration and diagnostics for Unified Core. |
 
 All seven packages are MIT Open Beta releases. Check included notices for
 separately licensed dependencies. The initial public collection represents
